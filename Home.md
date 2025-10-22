@@ -6,3 +6,8 @@ https://barionleg.github.io/react-force-graph/example/large-graph/index.html
 
 
 https://barionleg.github.io/react-force-graph/example/text-nodes/index-3d.html
+
+
+
+
+https://app.unpkg.com/react@19.0.0/files/cjs
