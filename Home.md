@@ -11,3 +11,6 @@ https://barionleg.github.io/react-force-graph/example/text-nodes/index-3d.html
 
 
 https://app.unpkg.com/react@19.0.0/files/cjs
+
+
+https://observablehq.com/d/8a4b06dec884d409
