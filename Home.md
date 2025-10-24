@@ -18,3 +18,36 @@ https://observablehq.com/d/8a4b06dec884d409
 
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9a38661f-0e93-4853-b77b-10b3c5c535b8" />
+
+https://bl.ocks.org/barionleg/a90c2389b9bd95f14ef10e38c8c8c826
+
+https://barionleg.github.io/react-force-graph/example/ekimBostock/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5cc1a465-6561-4636-8c85-902953b76cae" />
+
+
+after clicking on button: show me something else
+
+https://bl.ocks.org/barionleg/b6cf4df944c1837e78401ed517b9ae6c/
+
+https://github.com/barionleg/d3-force
+
+https://barionleg.github.io/react-force-graph/example/ekimBostock/index.html
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/2a104921-555b-47af-8cab-775e701cf312" />
+
+
+
+after clicking on button: show me something else
+
+https://bl.ocks.org/barionleg/6f7bfc8ab1ec9b5adbe4143e79abf931
+
+https://barionleg.github.io/react-force-graph/example/ekimBostock/index.html
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/edc1072a-cb08-489c-b0be-8fae8db921b2" />
+
+
+
+
