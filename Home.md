@@ -55,3 +55,7 @@ https://barionleg.github.io/react-force-graph/example/ekimBostock/fdn/index.html
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1d30ffab-c285-467f-bf00-f4951581aa3b" />
 
 
+https://www.ibm.com/docs/en/aix/7.1.0?topic=adapters-ascii-decimal-hexadecimal-octal-binary-conversion-table
+
+<img width="1344" height="761" alt="image" src="https://github.com/user-attachments/assets/c4a89808-e3a0-46a9-9015-149c6d3e5f12" />
+
