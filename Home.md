@@ -103,4 +103,5 @@ https://barionleg.github.io/react-force-graph/example/ekimBostock/ccflg.d3.v4/in
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e55c2b49-9982-47de-a5fd-21db7716af14" />
 
+<img width="1348" height="589" alt="image" src="https://github.com/user-attachments/assets/a0d697a8-c59a-4f48-93a7-3ab8c9b25b5e" />
 
