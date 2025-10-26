@@ -68,3 +68,11 @@ https://gist.github.com/barionleg/69c3fed77240599a820f95ea4d941987
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/600c3cd3-7d4d-417f-9dc1-c9fe188ee83b" />
 
 
+
+[ВивАЯ® ИТАЛИЯR &⚛& nuttella®](https://github.com/barionleg/react-force-graph/edit/master/example/ekimBostock/blocks.org/readme.md)
+
+
+https://barionleg.github.io/react-force-graph/example/ekimBostock/blocks.org/index.html 
+
+<img width="960" height="500" alt="image" src="https://github.com/user-attachments/assets/668c2435-7b19-4b5f-812a-410601210c89" />
+
