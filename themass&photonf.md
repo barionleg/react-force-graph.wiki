@@ -35,4 +35,12 @@ https://youtu.be/nQsoBtIUBUs?t=3740
 
 PhotoLJumიн°©yNThesisek_synthesizer
 
+https://en.wikipedia.org/wiki/Lagrangian_(field_theory)
+
+https://en.wikipedia.org/wiki/Lagrangian_mechanics
+
+https://en.wikipedia.org/wiki/Joseph-Louis_Lagrange
+
+https://en.wikipedia.org/wiki/Villejuif–Léo_Lagrange_station
+
 Lee 🐝dgeჼs
