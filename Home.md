@@ -78,3 +78,8 @@ https://barionleg.github.io/react-force-graph/example/ekimBostock/blocks.org/ind
 
 <img width="960" height="500" alt="image" src="https://github.com/user-attachments/assets/668c2435-7b19-4b5f-812a-410601210c89" />
 
+
+
+
+https://gist.github.com/barionleg/072a2cd2ec22b094b2872ac5bd63f57b
+
