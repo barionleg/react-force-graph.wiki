@@ -89,4 +89,6 @@ https://barionleg.github.io/react-force-graph/example/ekimBostock/blocks.org/rvo
 
 <img width="994" height="522" alt="image" src="https://github.com/user-attachments/assets/35e53ce7-d1bf-4694-a0af-09bcdbd8dac2" />
 
+more jLouvain: https://github.com/barionleg/jLouvain/wiki
+
 ბ. ლი
