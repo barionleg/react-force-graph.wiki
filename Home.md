@@ -1,5 +1,15 @@
 [Welcome to the react-force-graph wiki!](https://github.com/barionleg/react-force-graph/wiki/Home)
 
+solar systems
+
+https://barionleg.github.io/react-force-graph/example/html-nodes/index10.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/629f5be4-b9e1-41d1-8b00-0ca9e54003f4" />
+
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/be1121a2-a5de-4db5-98fb-ac4ae1fd9c15" />
+
+
 
 https://barionleg.github.io/react-force-graph/example/large-graph/index.html
 
